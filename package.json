@@ -45,8 +45,8 @@
   "dependencies": {
     "@aws-sdk/client-account": "^3.350.0",
     "@aws-sdk/client-lambda": "^3.350.0",
+    "@aws-sdk/client-sts": "^3.1182.0",
     "@aws-sdk/shared-ini-file-loader": "^3.347.0",
-    "@inquirer/prompts": "^2.1.1",
     "@inquirer/select": "^1.2.1",
     "chalk": "^5.2.0",
     "commander": "^10.0.1",

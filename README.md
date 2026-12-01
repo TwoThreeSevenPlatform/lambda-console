@@ -1,5 +1,7 @@
 # Lambda Console
 
+> **Fork notice:** This is TwoThreeSevenPlatform's fork of [rails-lambda/lambda-console](https://github.com/rails-lambda/lambda-console). It adds [persistent command history](#command-history). Install it from this repo, not from npm: the `lambda-console-cli` package on npm is the upstream version.
+
 ☁️🐚 A CLI to run shell commands or interact with your application on Lambda. This includes typical shell commands like `cat /etc/os-release` or language-specific interactions directly with your running application like Ruby's IRB prompt or Rails console.
 
 ![Lambda Console CLI Screenshot](./images/lambda-console-cli-dark.png#gh-dark-mode-only)
@@ -9,9 +11,13 @@ The Lambda Console is language agnostic and its [event specification](#specficat
 
 ## ⬇️ Installation
 
+Install this fork from GitHub (requires Node 18+):
+
 ```shell
-npm install -g lambda-console-cli
+npm install -g github:TwoThreeSevenPlatform/lambda-console
 ```
+
+To update to the latest version, run the same command again. This installs the same `lambda-console-cli` command as the upstream package, so uninstall the upstream one first if you have it (`npm uninstall -g lambda-console-cli`).
 
 ## 🐚 Usage
 
