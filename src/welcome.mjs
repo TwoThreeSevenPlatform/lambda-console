@@ -38,6 +38,7 @@ class Welcome {
   get description() {
     return `
     ${chalk.blue("⛅️⛅️⛅️ Welcome to the Lambda Console! ⛅️⛅️⛅️")}
+    ${chalk.cyan("TwoThreeSevenPlatform fork · github.com/TwoThreeSevenPlatform/lambda-console")}
     ${this.session.program.description()}
     To get started, we will need to setup your AWS client for this session.
     `;
