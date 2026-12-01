@@ -1,5 +1,5 @@
 import chalk from "chalk";
-import { input } from "@inquirer/prompts";
+import Prompt from "./prompt.mjs";
 import select from "@inquirer/select";
 
 class ModeRunner {
@@ -9,21 +9,12 @@ class ModeRunner {
 
   async invoke() {
     await this.askForDisplayMode();
-    let command = "";
+    const prompt = new Prompt("run");
     while (true) {
-      command = await input({
-        message: ">",
-        validate: function (value) {
-          if (value.length >= 1) {
-            return true;
-          } else {
-            return "Please enter at least one character.";
-          }
-        },
-      });
+      const command = await prompt.ask();
       if (command === "exit") {
+        prompt.close();
         break;
-        process.exit(0);
       }
       const event = this.event(command);
       const { body, statusCode } = await this.lambda.invoke(event);

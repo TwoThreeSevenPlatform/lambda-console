@@ -9,7 +9,7 @@
     "url": "https://github.com/rails-lambda/lambda-console"
   },
   "engines": {
-    "node": ">=14.0.0"
+    "node": ">=18.0.0"
   },
   "bin": {
     "lambda-console-cli": "./index.mjs"
@@ -22,11 +22,11 @@
   ],
   "pkg": {
     "targets": [
-      "node14-linux-x64",
-      "node14-linux-arm64",
-      "node14-macos-x64",
-      "node14-macos-arm64",
-      "node14-win-x64"
+      "node18-linux-x64",
+      "node18-linux-arm64",
+      "node18-macos-x64",
+      "node18-macos-arm64",
+      "node18-win-x64"
     ],
     "outputPath": "lambda-console-cli"
   },

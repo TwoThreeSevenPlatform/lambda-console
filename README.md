@@ -33,6 +33,10 @@ Options:
   -h, --help                    display help for command
 ```
 
+### Command History
+
+Use the Up/Down arrows to navigate previous commands. History persists between sessions, kept separately per mode in `~/.lambda_console_history_run` and `~/.lambda_console_history_interact` (last 1000 entries, file mode `0600`). Commands that start with a space are not saved, so you can keep secrets out of the file. Set `LAMBDA_CONSOLE_HISTFILE` to use a different file.
+
 ## 🏘️ Implementations
 
 Have you created a language-specific package or implemented the Lambda Console specification in your framework? Open an GitHub issue and [share your project](https://github.com/rails-lambda/lambda-console/issues/new/choose) with us. We will add it to this list below.
