@@ -7,7 +7,7 @@ class ModeInteract {
   }
 
   async invoke() {
-    const prompt = new Prompt("interact");
+    const prompt = new Prompt();
     while (true) {
       const command = await prompt.ask();
       if (command === "exit") {

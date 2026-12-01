@@ -9,7 +9,7 @@ class ModeRunner {
 
   async invoke() {
     await this.askForDisplayMode();
-    const prompt = new Prompt("run");
+    const prompt = new Prompt();
     while (true) {
       const command = await prompt.ask();
       if (command === "exit") {

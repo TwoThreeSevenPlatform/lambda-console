@@ -1,6 +1,6 @@
 # Lambda Console
 
-> **Fork notice:** This is TwoThreeSevenPlatform's fork of [rails-lambda/lambda-console](https://github.com/rails-lambda/lambda-console). It adds [persistent command history](#command-history). Install it from this repo, not from npm: the `lambda-console-cli` package on npm is the upstream version.
+> **Fork notice:** This is TwoThreeSevenPlatform's fork of [rails-lambda/lambda-console](https://github.com/rails-lambda/lambda-console). It adds [command history](#command-history) (Up/Down arrows, current session only)(#command-history). Install it from this repo, not from npm: the `lambda-console-cli` package on npm is the upstream version.
 
 ☁️🐚 A CLI to run shell commands or interact with your application on Lambda. This includes typical shell commands like `cat /etc/os-release` or language-specific interactions directly with your running application like Ruby's IRB prompt or Rails console.
 
@@ -41,7 +41,7 @@ Options:
 
 ### Command History
 
-Use the Up/Down arrows to navigate previous commands. History persists between sessions, kept separately per mode in `~/.lambda_console_history_run` and `~/.lambda_console_history_interact` (last 1000 entries, file mode `0600`). Commands that start with a space are not saved, so you can keep secrets out of the file. Set `LAMBDA_CONSOLE_HISTFILE` to use a different file.
+Use the Up/Down arrows to navigate previous commands in the current session. History is kept in memory only and discarded when the console exits; nothing is written to disk.
 
 ## 🏘️ Implementations
 
